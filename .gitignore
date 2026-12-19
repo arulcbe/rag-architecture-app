@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Vector database (generated locally)
+vector_db/
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+
+# macOS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
